@@ -4,7 +4,7 @@ The 14-page company profile provided the website’s company, project, equipment
 
 ## Company approvals
 
-- [ ] Ask Perfect Engineering to confirm the legal company name, the address on Bhore Road in Kateya, Mr. Guddu Sharma’s published contact details and the intended enquiry inbox. Page 14 matches the brief. Independent contact confirmation is pending.
+- [ ] Ask Perfect Engineering to confirm the legal company name, the address on Bhore Road in Kateya, Mr. Guddu Sharma’s contact details and the intended enquiry inbox. Replace the website’s dummy phone number with the confirmed number before launch. Page 14 records the original contact details.
 - [ ] Obtain approval for the full downloadable brochure, the company wordmarks, cover and background imagery, and each third-party logo used on the site. The unidentified page 8 mark is kept in the original crop archive and omitted from the standalone website logo grid. Its appearance in the downloadable brochure also needs review.
 - [ ] Verify usage rights for the project, gallery and equipment photos. Request higher-resolution originals for the site photos from pages 7 and 9. Request corrected or separate originals for Sahyadri and Kamakhya. Their two brochure listings appear to show the same photograph.
 - [ ] Review the proposed vision, seven-step workflow, privacy notice and terms before launch.
